@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LINE GRAVERSEN | Sports Journalist Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a href="#home" class="brand" aria-label="Line Graversen home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48" role="img">
+            <circle cx="24" cy="24" r="22"></circle>
+            <path d="M14 30l8-12 6 7 6-9"></path>
+          </svg>
+        </span>
+        <span class="brand-text">LINE GRAVERSEN</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        aria-controls="nav-panel"
+        aria-expanded="false"
+        aria-label="Open navigation menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <aside id="nav-panel" class="nav-panel" aria-hidden="true">
+      <nav class="nav-content" aria-label="Main navigation">
+        <a href="#home">HOME</a>
+        <a href="#work">WORK</a>
+        <a href="#services">SERVICES</a>
+        <a href="#about">ABOUT</a>
+        <a href="#contact">CONTACT</a>
+      </nav>
+    </aside>
+    <div class="nav-overlay" hidden></div>
+
+    <main>
+      <section id="home" class="hero section">
+        <div class="hero-copy">
+          <p class="eyebrow">SPORTS JOURNALISM • PAID MEDIA • SOCIAL STRATEGY</p>
+          <h1>Stories that move sports culture forward.</h1>
+          <p>
+            I am Line Graversen, a sports journalist building editorial work, paid media
+            campaigns, and social media management into one cohesive portfolio.
+          </p>
+          <a class="button" href="#contact">WORK WITH LINE</a>
+        </div>
+        <div class="hero-image floating">
+          <img
+            src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?auto=format&fit=crop&w=900&q=80"
+            alt="Sports stadium with dramatic lighting"
+          />
+        </div>
+      </section>
+
+      <section id="work" class="section">
+        <div class="section-heading">
+          <h2>Featured Work</h2>
+          <p>Example tiles showing editorial, campaign, and social work.</p>
+        </div>
+        <div class="work-grid">
+          <article class="tile">
+            <img
+              src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=900&q=80"
+              alt="Football players celebrating a goal"
+            />
+            <div class="tile-body">
+              <h3>Matchday Feature</h3>
+              <p>Longform game analysis with player interview highlights.</p>
+            </div>
+          </article>
+          <article class="tile">
+            <img
+              src="https://images.unsplash.com/photo-1459865264687-595d652de67e?auto=format&fit=crop&w=900&q=80"
+              alt="Athlete training on the track"
+            />
+            <div class="tile-body">
+              <h3>Paid Media Sprint</h3>
+              <p>Cross-platform ad creative + optimization for event visibility.</p>
+            </div>
+          </article>
+          <article class="tile">
+            <img
+              src="https://images.unsplash.com/photo-1471295253337-3ceaaedca402?auto=format&fit=crop&w=900&q=80"
+              alt="Basketball hoop against blue sky"
+            />
+            <div class="tile-body">
+              <h3>Social Content Series</h3>
+              <p>Weekly reels, threads, and live-posting strategy for fan growth.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="services" class="section soft-panel">
+        <div class="section-heading">
+          <h2>What I Offer</h2>
+        </div>
+        <div class="services-grid">
+          <div class="service">
+            <h3>Sports Journalism</h3>
+            <p>Match coverage, athlete storytelling, interviews, and op-eds.</p>
+          </div>
+          <div class="service">
+            <h3>Paid Media</h3>
+            <p>Campaign planning, ad copy testing, performance updates, and scaling.</p>
+          </div>
+          <div class="service">
+            <h3>Social Media Management</h3>
+            <p>Editorial calendars, fan engagement, and channel-specific content.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="section-heading">
+          <h2>Portfolio Gallery</h2>
+          <p>Reserved spaces for your own photo and project visuals.</p>
+        </div>
+        <div class="gallery">
+          <div class="photo-slot">YOUR PHOTO 01</div>
+          <div class="photo-slot">YOUR PHOTO 02</div>
+          <div class="photo-slot">YOUR PHOTO 03</div>
+          <div class="photo-slot">YOUR PHOTO 04</div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section">
+        <div class="section-heading">
+          <h2>Contact + Sign Up</h2>
+          <p>For collaborations, campaign support, and media requests.</p>
+        </div>
+        <form class="contact-form" action="#" method="post">
+          <label>
+            Full Name
+            <input type="text" name="name" placeholder="Your name" required />
+          </label>
+          <label>
+            Email Address
+            <input type="email" name="email" placeholder="you@email.com" required />
+          </label>
+          <label>
+            Project Type
+            <select name="projectType" required>
+              <option value="">Select one</option>
+              <option>Sports Journalism</option>
+              <option>Paid Media Campaign</option>
+              <option>Social Media Management</option>
+            </select>
+          </label>
+          <label class="message-field">
+            Message
+            <textarea
+              name="message"
+              placeholder="Tell me about your project..."
+              rows="4"
+              required
+            ></textarea>
+          </label>
+          <button class="button" type="submit">SEND INQUIRY</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> LINE GRAVERSEN — SPORTS JOURNALIST PORTFOLIO</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

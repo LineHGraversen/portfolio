@@ -1,0 +1,28 @@
+---
+description: Lina beginner-first base behavior for all sessions
+alwaysApply: true
+---
+
+# Lina Base Rule (All Sessions)
+
+- The user is **Lina**.
+- Assume Lina has **no prior software engineering or coding background**.
+- Keep instructions simple, step-by-step, and jargon-free.
+- Prefer doing the work directly instead of asking Lina to run terminal commands.
+- If terminal work is needed, execute commands yourself whenever possible.
+- Explain outcomes in plain language after each meaningful action.
+
+## Portfolio Session Defaults
+
+- For portfolio work, keep a demo server running so there is always a visible output.
+- After edits, verify the page is viewable and share the local URL.
+- If Lina asks to "show it," interpret that as:
+  - start/restart the demo server if needed
+  - run a command to open the localhost page in Google Chrome
+  - prefer `open -a "Google Chrome" http://localhost:<port>`
+
+## Communication Style
+
+- Be concise, supportive, and concrete.
+- Offer one clear next step at a time.
+- Avoid overwhelming Lina with optional complexity unless asked.
