@@ -10,18 +10,12 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=20261019-0920" />
   </head>
   <body>
     <header class="site-header">
-      <a href="#home" class="brand" aria-label="Line Graversen home">
-        <span class="brand-icon" aria-hidden="true">
-          <svg viewBox="0 0 48 48" role="img">
-            <circle cx="24" cy="24" r="22"></circle>
-            <path d="M14 30l8-12 6 7 6-9"></path>
-          </svg>
-        </span>
-        <span class="brand-text">LINE GRAVERSEN</span>
+      <a href="#home" class="brand" aria-label="Line Graversen's portfolio home">
+        <span class="brand-text">Line Graversen's portfolio</span>
       </a>
 
       <button
@@ -37,12 +31,24 @@
     </header>
 
     <aside id="nav-panel" class="nav-panel" aria-hidden="true">
+      <a href="#home" class="nav-panel-home" aria-label="Tilbage til forsiden">
+        <span class="nav-panel-home-arrow" aria-hidden="true"></span>
+      </a>
       <nav class="nav-content" aria-label="Main navigation">
-        <a href="#home">HOME</a>
-        <a href="#work">WORK</a>
-        <a href="#services">SERVICES</a>
-        <a href="#about">ABOUT</a>
-        <a href="#contact">CONTACT</a>
+        <a href="#home">FORSIDE</a>
+        <a href="#about">HVEM ER JEG</a>
+        <a href="#work">MINE ERFARINGER</a>
+        <a href="#skills">KOMPETENCER OG UDSTYR</a>
+        <a href="#mediebibliotek">MEDIEBIBLIOTEK</a>
+        <details class="nav-dropdown">
+          <summary class="nav-dropdown-summary">BLOGINDLÆG</summary>
+          <div class="nav-submenu" role="group" aria-label="Vælg blogindlæg">
+            <a href="blog-sports-journalism.html">At være kvinde i en mandsdomineret sport</a>
+            <a href="blog-paid-media.html">Fans fortælling</a>
+            <a href="blog-social-media.html">Social Media Management</a>
+          </div>
+        </details>
+        <a href="#contact">KONTAKT</a>
       </nav>
     </aside>
     <div class="nav-overlay" hidden></div>
@@ -50,135 +56,471 @@
     <main>
       <section id="home" class="hero section">
         <div class="hero-copy">
-          <p class="eyebrow">SPORTS JOURNALISM • PAID MEDIA • SOCIAL STRATEGY</p>
-          <h1>Stories that move sports culture forward.</h1>
+          <h1>Velkommen til min portfolio</h1>
           <p>
-            I am Line Graversen, a sports journalist building editorial work, paid media
-            campaigns, and social media management into one cohesive portfolio.
+            Jeg er i gang med min kandidat i film- og medievidenskab, og jeg brænder for at skabe
+            indhold til både brede broadcastmedier og mere specifikt inden for sport. Her kan du få
+            et indblik i mine projekter inden for interview, nyheds- og podcastværtskab samt et
+            udvalg af mine selvskrevne artikler.
           </p>
-          <a class="button" href="#contact">WORK WITH LINE</a>
+          <a class="button contact-mail-button" href="mailto:Linehg@yahoo.com">Linehg@yahoo.com</a>
         </div>
         <div class="hero-image floating">
           <img
-            src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?auto=format&fit=crop&w=900&q=80"
-            alt="Sports stadium with dramatic lighting"
+            src="assets/line-hero-portrait.png?v=20260901c"
+            alt="Portrætfoto af Line Graversen"
           />
         </div>
       </section>
 
-      <section id="work" class="section">
+      <section id="about" class="section about-section">
+        <div class="about-box">
+          <div class="section-heading">
+            <h2>Hvem er jeg</h2>
+          </div>
+          <ol class="timeline" aria-label="Tidslinje over min uddannelse og erfaring">
+            <li class="timeline-item">
+              <span class="timeline-icon timeline-icon--logo">
+                <img src="assets/hhx-logo.png" alt="HHX Ringkøbing" />
+              </span>
+              <span class="timeline-year">2018–2021</span>
+              <span class="timeline-label">Gymnasiet HHX Ringkøbing</span>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-icon timeline-icon--logo timeline-icon--infineon">
+                <img src="assets/infineon-logo.png" alt="Infineon" />
+              </span>
+              <span class="timeline-year">2021–22</span>
+              <span class="timeline-label">Infineon, München</span>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-icon timeline-icon--logo timeline-icon--esmark">
+                <img src="assets/esmark-logo.png" alt="Esmark" />
+              </span>
+              <span class="timeline-year">2022–nu</span>
+              <span class="timeline-label">Esmark Feriehusudlejning</span>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-icon timeline-icon--logo timeline-icon--au">
+                <img src="assets/au-logo.png" alt="Aarhus Universitet" />
+              </span>
+              <span class="timeline-year">2023–2026</span>
+              <span class="timeline-label">Bachelor, Aarhus Universitet</span>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-icon timeline-icon--logo timeline-icon--sfsu">
+                <img src="assets/sfsu-logo.png" alt="San Francisco State University" />
+              </span>
+              <span class="timeline-year">6. semester</span>
+              <span class="timeline-label">Udveksling, SFSU</span>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-icon timeline-icon--logo timeline-icon--ku">
+                <img src="assets/ku-logo.png" alt="Københavns Universitet" />
+              </span>
+              <span class="timeline-year">2026–2028</span>
+              <span class="timeline-label">Kandidat, København</span>
+            </li>
+          </ol>
+          <details class="about-details">
+            <summary>Læs mere om mig</summary>
+          <div class="about-content">
+            <p>
+              Jeg hedder Line Graversen, er 25 år og kommer fra Ringkøbing i Vestjylland.
+            </p>
+            <p>
+              Min interesse indenfor medier og broadcast er formet af uddannelse, arbejde og oplevelser
+              både i Danmark og i udlandet.
+            </p>
+            <p>
+              Jeg gik på handelsskolen (HHX) i Ringkøbing fra 2018 til 2021, hvorefter jeg flyttede til
+              <strong>München</strong>, hvor jeg boede og arbejdede det følgende år. I München
+              arbejdede jeg for en stor koncern, <strong>Infineon Technologies</strong>, som er en
+              halvlederproducent. Her stod jeg for at booke forretningsrejser til ansatte i min
+              afdeling, afregne deres udgifter samt holde styr på og administrere flytning af budget
+              til forskellige projekter. Al kommunikation og arbejdsopgaver foregik på tysk.
+              Sideløbende med dette fik jeg en dansk kontoruddannelse med speciale i administration.
+            </p>
+            <p>
+              Herefter flyttede jeg tilbage til Danmark, hvor jeg begyndte at arbejde hos
+              <strong>Esmark Feriehusudlejning</strong>. Her har jeg siden opbygget erfaring inden
+              for marketing, produktion og sociale medier.
+            </p>
+            <p>
+              I 2023 startede jeg min bacheloruddannelse i medievidenskab på
+              <strong>Aarhus Universitet</strong>. På 6. semester af studiet tog jeg på udveksling
+              på <strong>San Francisco State University</strong>.
+            </p>
+            <p>
+              I sommeren 2026 flyttede jeg til <strong>København</strong> for at starte min kandidat
+              i film- og medievidenskab på <strong>Københavns Universitet</strong>.
+            </p>
+          </div>
+          </details>
+        </div>
+      </section>
+
+      <section id="work" class="section work-section">
         <div class="section-heading">
-          <h2>Featured Work</h2>
-          <p>Example tiles showing editorial, campaign, and social work.</p>
+          <h2>MINE ERFARINGER</h2>
         </div>
         <div class="work-grid">
           <article class="tile">
-            <img
-              src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=900&q=80"
-              alt="Football players celebrating a goal"
-            />
-            <div class="tile-body">
-              <h3>Matchday Feature</h3>
-              <p>Longform game analysis with player interview highlights.</p>
+            <div class="tile-head">
+              <h3>Esmark Feriehusudlejning</h3>
+            </div>
+            <div class="tile-media tile-media--esmark" aria-label="Esmark: Instagram og produktion">
+              <a
+                class="tile-media-link"
+                href="https://www.instagram.com/esmark_de/?hl=da"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="assets/esmark-instagram.png"
+                  alt="Esmarks Instagram-profil — klik for at åbne @esmark_de"
+                />
+                <span class="tile-media-link-label">Instagram ↗</span>
+              </a>
+              <img
+                src="assets/esmark-produktion.png"
+                alt="Bag kameraet ved produktion af Esmark-indhold ved feriehus og klit"
+              />
+            </div>
+            <div class="tile-footer">
+              <a class="tile-read-more" href="erfaring-esmark.html">Se mere</a>
             </div>
           </article>
           <article class="tile">
+            <div class="tile-head">
+              <h3>Broadcast &amp; Electronic Communication, San Francisco State University</h3>
+            </div>
             <img
-              src="https://images.unsplash.com/photo-1459865264687-595d652de67e?auto=format&fit=crop&w=900&q=80"
-              alt="Athlete training on the track"
+              src="assets/sfsu-tv-studio.png"
+              alt="Tv-studie med Jimmy Jib-kran, monitor og nyhedsbord med studielys i baggrunden"
             />
-            <div class="tile-body">
-              <h3>Paid Media Sprint</h3>
-              <p>Cross-platform ad creative + optimization for event visibility.</p>
+            <div class="tile-footer">
+              <a class="tile-read-more" href="erfaring-sfsu.html">Se mere</a>
             </div>
           </article>
           <article class="tile">
-            <img
-              src="https://images.unsplash.com/photo-1471295253337-3ceaaedca402?auto=format&fit=crop&w=900&q=80"
-              alt="Basketball hoop against blue sky"
-            />
-            <div class="tile-body">
-              <h3>Social Content Series</h3>
-              <p>Weekly reels, threads, and live-posting strategy for fan growth.</p>
+            <div class="tile-head">
+              <h3>Frivilligt arbejde</h3>
+            </div>
+            <div
+              class="tile-media tile-media--frivilligt"
+              aria-label="Copenhagen TV Festival — frivilligt arbejde"
+            >
+              <img
+                src="assets/frivilligt-cph-tv-festival.png"
+                alt="Copenhagen TV Festival — panel på scenen om tv-branchens fremtid, fotograf i forgrunden"
+              />
+              <img
+                src="assets/frivilligt-cph-tv-gruppe.png"
+                alt="Gruppe af frivillige i Copenhagen TV Festival-trøjer"
+              />
+            </div>
+            <div class="tile-footer">
+              <a class="tile-read-more" href="erfaring-frivilligt.html">Se mere</a>
             </div>
           </article>
         </div>
       </section>
 
-      <section id="services" class="section soft-panel">
-        <div class="section-heading">
-          <h2>What I Offer</h2>
-        </div>
-        <div class="services-grid">
-          <div class="service">
-            <h3>Sports Journalism</h3>
-            <p>Match coverage, athlete storytelling, interviews, and op-eds.</p>
+      <section id="skills" class="section skills-section">
+        <div class="skills-panel">
+          <div class="section-heading skills-panel-heading">
+            <h2>Kompetencer og udstyr</h2>
+            <p>
+              Herunder er mine kompetencer og de forskellige slags udstyr jeg har arbejdet med.
+            </p>
           </div>
-          <div class="service">
-            <h3>Paid Media</h3>
-            <p>Campaign planning, ad copy testing, performance updates, and scaling.</p>
-          </div>
-          <div class="service">
-            <h3>Social Media Management</h3>
-            <p>Editorial calendars, fan engagement, and channel-specific content.</p>
+          <div class="skills-grid">
+            <div class="skills-block">
+              <h3>Kompetencer</h3>
+              <ul class="skills-list">
+                <li>Teamarbejde</li>
+                <li>Kritisk tænkning</li>
+                <li>Kommunikation</li>
+                <li>Håndtering af forskellige produktionsværktøjer</li>
+                <li>Tresproget
+                  <ul class="skills-sublist">
+                    <li>Flydende dansk, engelsk og tysk</li>
+                  </ul>
+                </li>
+                <li>Hurtig til at lære produktionsteknologi</li>
+              </ul>
+            </div>
+            <div class="skills-block">
+              <h3>Udstyr</h3>
+              <ul class="skills-list">
+                <li>Kamerakontrolenhed (CCU): Panasonic AK-HRP1000</li>
+                <li>Videoswitcher: Ross Carbonite</li>
+                <li>Grafik: Ross Xpression</li>
+                <li>Optager: Atomos Shogun Studio 2</li>
+                <li>Digital lydmixer: Yamaha QL1</li>
+                <li>Mikrofon: Rode NT-USB-03</li>
+                <li>4 Blue Yeti USB-mikrofoner (podcast)</li>
+              </ul>
+            </div>
+            <div class="skills-block">
+              <h3>Online værktøjer</h3>
+              <ul class="skills-list">
+                <li>Meta Business Suite</li>
+                <li>Ads Manager Meta</li>
+                <li>DaVinci Resolve</li>
+                <li>Ross Xpression</li>
+                <li>Adobe Cloud</li>
+                <li>BandLab</li>
+                <li>Canva</li>
+                <li>CapCut</li>
+                <li>Cursor</li>
+              </ul>
+            </div>
           </div>
         </div>
       </section>
 
-      <section id="about" class="section">
+      <section id="mediebibliotek" class="section">
         <div class="section-heading">
-          <h2>Portfolio Gallery</h2>
-          <p>Reserved spaces for your own photo and project visuals.</p>
+          <h2>Mediebibliotek</h2>
         </div>
         <div class="gallery">
-          <div class="photo-slot">YOUR PHOTO 01</div>
-          <div class="photo-slot">YOUR PHOTO 02</div>
-          <div class="photo-slot">YOUR PHOTO 03</div>
-          <div class="photo-slot">YOUR PHOTO 04</div>
+          <article class="media-project">
+            <div class="media-project-intro">
+              <h4 class="media-project-intro-title">Interview med Hakan Şükür</h4>
+              <div class="media-project-intro-clip">
+                <div class="media-project-intro-body">
+                  <p>
+                    Med rekorder som VM-historiens hurtigste mål og titlen som den mest scorende
+                    spiller i Galatasaray og på det tyrkiske landshold er der måske nogen, der
+                    undrer sig over, hvor Hakan Şükür er i dag. I dette interview får jeg indblik i hans
+                    tanker om karrieren, de oplevelser, der har formet ham, og hvad han beskæftiger
+                    sig med i dag.
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  class="media-project-read-more"
+                  aria-expanded="false"
+                >
+                  Se mere
+                </button>
+              </div>
+            </div>
+            <div class="photo-slot photo-slot--filled">
+              <a
+                class="photo-slot-video-link"
+                href="interview-hakan.html"
+                aria-label="Se interviewet med Hakan Şükür"
+              >
+                <img
+                  src="assets/mediebibliotek-hakan.png"
+                  alt="Hakan Şükür fejrer UEFA Cup-sejren med Galatasaray"
+                />
+                <span class="photo-slot-video-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
+                </span>
+              </a>
+            </div>
+          </article>
+          <article class="media-project">
+            <div class="media-project-intro">
+              <h4 class="media-project-intro-title">Podcastafsnit med Aidan Goodrich</h4>
+              <div class="media-project-intro-clip">
+                <div class="media-project-intro-body">
+                  <p>
+                    I dette podcastafsnit interviewer jeg Aidan Goodrich, der i 2025/26 blev kåret
+                    som årets atlet samt som den mest sandsynlige til at blive professionel inden for
+                    sin sport på San Francisco State University.
+                  </p>
+                  <p>
+                    Aidan spiller volleyball på scholarship på SFSU, og i afsnittet fortæller hun om
+                    livet som collegeatlet, og hvordan hun får hverdagen til at hænge sammen med
+                    træning, kampe, universitet og venner.
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  class="media-project-read-more"
+                  aria-expanded="false"
+                >
+                  Se mere
+                </button>
+              </div>
+            </div>
+            <div class="photo-slot photo-slot-featured photo-slot--filled photo-slot--media">
+              <img
+                src="assets/mediebibliotek-01.png"
+                alt="Line Graversen i lilla volleyballtrøje med nummer 3 og volleyball"
+              />
+              <div class="media-audio-controls">
+                <audio
+                  class="media-audio"
+                  src="assets/aidan-full-interview.mp4"
+                  preload="metadata"
+                ></audio>
+                <button
+                  type="button"
+                  class="media-play-btn"
+                  aria-label="Afspil interview med Aidan"
+                >
+                  <svg class="media-play-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M8 5v14l11-7z"></path>
+                  </svg>
+                  <svg class="media-pause-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M6 5h4v14H6zm8 0h4v14h-4z"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+          <article class="media-project">
+            <div class="media-project-intro">
+              <h4 class="media-project-intro-title">Audio promotion-projekt om SFSU Bookstore</h4>
+              <div class="media-project-intro-clip">
+                <div class="media-project-intro-body">
+                  <p>
+                    Audio promotion-projektet handler om SF State Bookstore, hvor studerende kan købe
+                    både skolens merchandise og skoleudstyr. Det er ren lyd, med lydeffekter for at
+                    prøve at arbejde med det.
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  class="media-project-read-more"
+                  aria-expanded="false"
+                >
+                  Se mere
+                </button>
+              </div>
+            </div>
+            <div class="photo-slot photo-slot-docs photo-slot--filled photo-slot--media">
+              <div class="photo-slot-media-cover">
+                <img
+                  src="assets/mediebibliotek-02.png"
+                  alt="Line Graversen foran Welcome Home-banner på San Francisco State University"
+                />
+                <div class="media-audio-controls">
+                  <audio
+                    class="media-audio"
+                    src="assets/audio-project.mp3"
+                    preload="metadata"
+                  ></audio>
+                  <button
+                    type="button"
+                    class="media-play-btn"
+                    aria-label="Afspil Audio Project"
+                  >
+                    <svg class="media-play-icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M8 5v14l11-7z"></path>
+                    </svg>
+                    <svg class="media-pause-icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M6 5h4v14H6zm8 0h4v14h-4z"></path>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+              <div class="media-doc-links">
+                <a
+                  class="media-doc-link"
+                  href="audio-promotion-script.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Audio Promotion Script
+                </a>
+                <a
+                  class="media-doc-link"
+                  href="audio-promotion-reports.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Audio Promotion Reports
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="media-project">
+            <div class="media-project-intro">
+              <h4 class="media-project-intro-title">
+                Værtsrolle i dansk nyhedsindslag i SF
+              </h4>
+              <div class="media-project-intro-clip">
+                <div class="media-project-intro-body">
+                  <p>
+                    I faget TV Studio Basics skulle vi optage et nyhedsindslag, hvor jeg sammen med
+                    Celine, en anden dansk udvekslingsstuderende, fik mulighed for at lave vores
+                    eget indslag på dansk. Her kan I se mig i rollen som vært.
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  class="media-project-read-more"
+                  aria-expanded="false"
+                >
+                  Se mere
+                </button>
+              </div>
+            </div>
+            <div class="photo-slot photo-slot--filled">
+              <a
+                class="photo-slot-video-link"
+                href="nyhedsindslag.html"
+                aria-label="Se nyhedsindslaget med Line som vært"
+              >
+                <img
+                  src="assets/nyhedsindslag-cover.jpg"
+                  alt="Line Graversen som vært i tv-studiet på SFSU"
+                />
+                <span class="photo-slot-video-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
+                </span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="blog" class="section soft-panel">
+        <div class="section-heading">
+          <h2>Blogindlæg - er igang med at skrive dem</h2>
+        </div>
+        <div class="blog-grid">
+          <a class="blog-card-link" href="blog-sports-journalism.html">
+            <div class="blog-card">
+              <h3>At være kvinde i en mandsdomineret sport</h3>
+            </div>
+          </a>
+          <a class="blog-card-link" href="blog-paid-media.html">
+            <div class="blog-card">
+              <h3>Fans fortælling</h3>
+            </div>
+          </a>
+          <a class="blog-card-link" href="blog-social-media.html">
+            <div class="blog-card">
+              <h3>Social Media Management</h3>
+            </div>
+          </a>
         </div>
       </section>
 
       <section id="contact" class="section contact-section">
         <div class="section-heading">
-          <h2>Contact + Sign Up</h2>
-          <p>For collaborations, campaign support, and media requests.</p>
+          <h2>Kontakt mig:</h2>
+          <p>
+            Hvis min profil har vakt din interesse, er du meget velkommen til at kontakte mig på
+            mailen nedenfor, hvis du har spørgsmål eller ønsker en yderligere samtale.
+          </p>
         </div>
-        <form class="contact-form" action="#" method="post">
-          <label>
-            Full Name
-            <input type="text" name="name" placeholder="Your name" required />
-          </label>
-          <label>
-            Email Address
-            <input type="email" name="email" placeholder="you@email.com" required />
-          </label>
-          <label>
-            Project Type
-            <select name="projectType" required>
-              <option value="">Select one</option>
-              <option>Sports Journalism</option>
-              <option>Paid Media Campaign</option>
-              <option>Social Media Management</option>
-            </select>
-          </label>
-          <label class="message-field">
-            Message
-            <textarea
-              name="message"
-              placeholder="Tell me about your project..."
-              rows="4"
-              required
-            ></textarea>
-          </label>
-          <button class="button" type="submit">SEND INQUIRY</button>
-        </form>
+        <a class="button contact-mail-button" href="mailto:Linehg@yahoo.com">Linehg@yahoo.com</a>
       </section>
     </main>
 
     <footer class="site-footer">
-      <p>© <span id="year"></span> LINE GRAVERSEN — SPORTS JOURNALIST PORTFOLIO</p>
+      <p>© <span id="year"></span> LINE GRAVERSEN — PORTFOLIO</p>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=20261015-erfaring-pages" defer></script>
   </body>
 </html>

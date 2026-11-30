@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Værtsrolle i dansk nyhedsindslag i SF | Line Graversen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=20261019-nyhedsindslag" />
+  </head>
+  <body class="blog-page">
+    <a class="blog-back" href="index.html#mediebibliotek">← Tilbage til mediebibliotek</a>
+    <article class="blog-article video-article">
+      <h1>Værtsrolle i dansk nyhedsindslag i SF</h1>
+      <div class="video-player">
+        <video
+          id="nyhedsindslag-video"
+          controls
+          autoplay
+          playsinline
+          preload="metadata"
+          poster="assets/nyhedsindslag-poster.jpg"
+          aria-label="Værtsrolle i dansk nyhedsindslag i SF"
+        >
+          <source src="assets/nyhedsindslag-h264.mp4" type="video/mp4" />
+          Din browser kan ikke afspille denne video.
+        </video>
+      </div>
+    </article>
+    <script>
+      const nyhedsindslagVideo = document.getElementById("nyhedsindslag-video");
+      if (nyhedsindslagVideo) {
+        const startVideo = () => {
+          const attempt = nyhedsindslagVideo.play();
+          if (attempt && typeof attempt.catch === "function") {
+            attempt.catch(() => {});
+          }
+        };
+        if (nyhedsindslagVideo.readyState >= 2) {
+          startVideo();
+        } else {
+          nyhedsindslagVideo.addEventListener("canplay", startVideo, { once: true });
+        }
+      }
+    </script>
+  </body>
+</html>

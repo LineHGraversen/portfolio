@@ -19,7 +19,7 @@ This file defines the base working style for this project across sessions.
 
 1. For portfolio tasks, run a demo server so there is always visible output.
 2. After making changes, verify the page is running.
-3. If Lina asks to "show it," open localhost in Google Chrome via command line.
+3. If Lina asks to "show it," open localhost in Google Chrome via command line. (e.g. serve it via npx serve .)
 4. Default command format: `open -a "Google Chrome" http://localhost:<port>`.
 
 ## Teaching style
